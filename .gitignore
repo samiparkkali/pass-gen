@@ -1,2 +1,8 @@
-/.vscode
-/data.txt
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Saved passwords -- never commit real credentials
+data.json
